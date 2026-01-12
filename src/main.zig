@@ -18,7 +18,8 @@ pub fn main() !void {
     var buf: [64]u8 = undefined;
 
     // TODO - remove this line or make it a cool intro
-    try led.sendColorAll(device, led.LedColor{ .r = 0, .g = 255, .b = 255 });
+    // try led.sendColorAll(device, led.LedColor{ .r = 0, .g = 255, .b = 255 });
+    try led.testingReport(device);
 
     try audio_devices.setup();
 

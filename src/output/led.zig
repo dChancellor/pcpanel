@@ -41,3 +41,8 @@ pub fn sendColorIsolateKnob(device: hid.HidDevicePtr, color: LedColor, restColor
     };
     try protocol.writeReport64(device, &instructions.report, instructions.context);
 }
+
+pub fn testingReport(device: hid.HidDevicePtr) LedError!void {
+    var instructions = try pro.testReport();
+    try protocol.writeReport64(device, &instructions.report, instructions.context);
+}
